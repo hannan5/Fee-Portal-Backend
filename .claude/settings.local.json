@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(\"---node---\")",
+      "PowerShell(\"---npm---\")",
+      "PowerShell(npm ls typeorm @nestjs/typeorm --depth=0)",
+      "PowerShell(npm run build 2>&1)",
+      "PowerShell(\"--- build ---\")"
+    ]
+  }
+}
